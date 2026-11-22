@@ -4,6 +4,9 @@ This repository maintains the organization’s public profile and default commun
 guidance. Visit [Knowledge Forge AI](https://www.knowledge-forge.ai/), the
 [GitHub profile](https://github.com/Knowledge-Forge-AI), or
 [Discussions](https://github.com/orgs/Knowledge-Forge-AI/discussions).
+The [mascot gallery](https://www.knowledge-forge.ai/gallery/) preserves previous
+portraits and concept studies, including Cloe from
+[Common Lore Index](https://cloe.knowledge-forge.ai/).
 
 - `profile/README.md`: the public organization profile.
 - `profile/assets/rei-ai.webp`: the original Rei Ai mascot illustration.

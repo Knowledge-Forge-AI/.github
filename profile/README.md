@@ -14,6 +14,7 @@ she brings a woodland perspective to the forge.
 
 **[Website](https://www.knowledge-forge.ai/)** ·
 **[Release journal](https://www.knowledge-forge.ai/journal/)** ·
+**[Mascot gallery](https://www.knowledge-forge.ai/gallery/)** ·
 **[Community discussions](https://github.com/orgs/Knowledge-Forge-AI/discussions)**
 
 ## Agent engineering and repository understanding
@@ -21,7 +22,7 @@ she brings a woodland perspective to the forge.
 | Project | Start here |
 | --- | --- |
 | **[Agentic Praxis Grimoire](https://www.knowledge-forge.ai/apgr/)** | Provider-neutral tools and skills for bounded agent engineering. Meet Shiori, APGR’s grimoire-obsessed high elf. [Source](https://github.com/Knowledge-Forge-AI/agentic-praxis-grimoire). |
-| **[RepoMap → Common Lore Index (CLOE)](https://github.com/Knowledge-Forge-AI/repo-map)** | Deterministic, evidence-linked knowledge graphs for repositories. The rebrand is in progress; current repository and CLI identities remain RepoMap. |
+| **[Common Lore Index (CLOE)](https://cloe.knowledge-forge.ai/)** | Deterministic, evidence-linked knowledge graphs for repositories, formerly RepoMap. Meet Cloe, the project’s data scientist mascot. [Source](https://github.com/Knowledge-Forge-AI/common-lore-index). |
 
 DINAS was the original inspiration for RepoMap: understanding a complex workstation
 needed a map of how its code, configuration and tools connect. [Read the origin
@@ -60,7 +61,7 @@ applications. Orihime, the celestial weaver, represents the family.
   APT, DNF and pacman repositories for both Linux architectures, including pacman
   AArch64. Nix has its own channel references; AUR publication remains deferred.
 - **[Knowledge Forge AI Homebrew tap](https://brew.rs9.knowledge-forge.ai/)** is the
-  organization-wide tap. Its current formulas cover APGR and four Theme Forge
+  organization-wide tap. Its current formulas cover APGR, RS9 and four Theme Forge
   products. Formula source defines versions and installation behavior; the tap
   README distinguishes declared targets from completed platform qualification.
 

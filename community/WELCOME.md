@@ -11,14 +11,16 @@ want to understand, what surprised you, or what could be easier.
 
 **[Explore the projects](https://www.knowledge-forge.ai/#projects)** ·
 **[Read the journal](https://www.knowledge-forge.ai/journal/)** ·
+**[Mascot gallery](https://www.knowledge-forge.ai/gallery/)** ·
 **[Organization guide](https://github.com/Knowledge-Forge-AI)**
 
 ## Find your corner of the forge
 
 - **Agent engineering:** [APGR](https://www.knowledge-forge.ai/apgr/)
   supplies bounded engineering primitives and skills.
-- **Repository understanding:** [RepoMap, rebranding toward CLOE](https://github.com/Knowledge-Forge-AI/repo-map),
-  develops evidence-linked repository knowledge graphs. [DINAS originally inspired
+- **Repository understanding:** [Common Lore Index (CLOE)](https://cloe.knowledge-forge.ai/),
+  formerly RepoMap, develops evidence-linked repository knowledge graphs.
+  Meet Cloe, the project’s data scientist mascot. [DINAS originally inspired
   the map](https://www.knowledge-forge.ai/journal/dinas-2026-10-22/).
 - **Visual systems:** [Theme Forge](https://tfnf.knowledge-forge.ai/) connects SVG
   assets, Starlight and Tailwind/shadcn themes, and a desktop workbench. Both
