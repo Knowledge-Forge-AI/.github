@@ -30,6 +30,8 @@ want to understand, what surprised you, or what could be easier.
   [Homebrew tap](https://brew.rs9.knowledge-forge.ai/) and
   [signed Linux repositories](https://tf.rs9.knowledge-forge.ai/) have distinct
   roles and project-specific qualification.
+  Start with the [RS9 0.1.0 CLI guide](https://github.com/Knowledge-Forge-AI/release-starport-9/blob/main/docs/rs9-cli.md)
+  for installation and local project validation.
 - **Workstations and test environments:** [DINAS](https://github.com/Knowledge-Forge-AI/darwin-is-not-a-snowflake)
   has public source previews; [ESA](https://github.com/Knowledge-Forge-AI/ephemeral-snowflake-artificer)
   develops image contracts and validation foundations.

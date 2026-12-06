@@ -57,6 +57,9 @@ applications. Orihime, the celestial weaver, represents the family.
 
 - **[Release Starport 9](https://rs9.knowledge-forge.ai/)** connects authoritative
   upstream releases to downstream packaging and qualification.
+  The released [RS9 0.1.0 CLI](https://github.com/Knowledge-Forge-AI/release-starport-9/blob/main/docs/rs9-cli.md)
+  supports local project validation and publication planning. The guide covers
+  installation and the supported distribution channels.
 - **[Theme Forge Packages](https://tf.rs9.knowledge-forge.ai/)** serves the signed
   APT, DNF and pacman repositories for both Linux architectures, including pacman
   AArch64. Nix has its own channel references; AUR publication remains deferred.
